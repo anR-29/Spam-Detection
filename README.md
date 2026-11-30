@@ -29,7 +29,7 @@ The loader creates `spam_project.sqlite`. The export script queries SQLite and w
 
 ## Train and test the models
 
-1. Open [Untitled0.ipynb](Untitled0.ipynb) in Google Colab.
+1. Open [spam_detection.ipynb](spam_detection.ipynb) in Google Colab.
 2. Upload `spam_project.sqlite` using the Colab **Files** sidebar.
 3. Run the notebook. At the end, type a sample message to get a prediction from each model.
 
