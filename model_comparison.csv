@@ -1,0 +1,5 @@
+model,outcome,message_count
+Logistic regression,Spam missed,36
+Logistic regression,Legitimate messages wrongly flagged,1
+Naive Bayes,Spam missed,44
+Naive Bayes,Legitimate messages wrongly flagged,0
